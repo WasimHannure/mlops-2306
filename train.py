@@ -11,7 +11,7 @@ model = LinearRegression()
 
 model.fit(X,y)
 
-prediction = model.prediction([[40]])
+prediction = model.predict([[40]])
 
 print(f"predicted sales for day 40: {prediction[0]}")
 
